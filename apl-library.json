@@ -1,0 +1,20 @@
+{
+  "name": "pulsar_galaxy_lib",
+  "package": "pulsar-galaxy-lib",
+  "version": "1.0.0",
+  "title": "مكتبة pulsar_galaxy_lib — مكتبة pulsar للغة APL للغة APL",
+  "description": "مكتبة pulsar للغة APL. كلمات عربية للغة APL تلف حزمة pulsar.",
+  "entry": "pulsar_galaxy_lib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulsar-galaxy-lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulsar_galaxy_lib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulsar_galaxy_lib"
+}
